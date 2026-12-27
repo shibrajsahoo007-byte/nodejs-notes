@@ -6,6 +6,7 @@ Remember: without next() or a response, the request hangs.
 
 code:
 
+```js
 const express = require("express");
 const users = require("./MOCK_DATA.json");
 const fs = require("fs");
@@ -72,3 +73,4 @@ app.post("/api/users", (req, res) => {
 })
 
 app.listen(PORT, () => console.log(`Server started at PORT: ${PORT}`))
+```
